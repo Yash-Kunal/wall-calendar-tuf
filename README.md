@@ -1,4 +1,4 @@
-# Interactive Wall Calendar (Next.js)
+# Interactive Wall Calendar 
 
 A frontend-only wall calendar component inspired by a physical hanging calendar with:
 
